@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Zero is in the quantified domain and gives 0 + 0 = 0. Each successor is also in the domain, and the equation holds at arbitrary n by the zero equation for the right argument of Nat.add.",
+      "clause": "full-statement",
+      "conclusion": "For the same n on both sides, adding zero in the right operand leaves n unchanged. The proposition has one equality and makes a claim for every natural number.",
+      "definitions": "Lean resolves the zero literal in the sum to Nat, the plus sign to Nat.add, and the equality to equality of natural numbers. Nat.add has a defining equation Nat.add a Nat.zero = a.",
+      "dependencies": "The committed target imports Mathlib under Lean leanprover/lean4:v4.35.0 and Mathlib revision 56a005855ea17e0b0958f73ec801ae140b0a1679. The statement uses core Nat, Nat.add, Eq and universal quantification. The core theorem Nat.add_zero already proves the identity.",
+      "hypotheses": "The source restricts n by its type alone. The Lean target introduces the Nat binder and supplies the equality directly, with no antecedent, size restriction or premise on n.",
+      "nonvacuity": "The quantified type is inhabited by 0 and its successor 1. Specializing at 1 yields 1 + 0 = 1. Both examples exercise the same equation required of all n.",
+      "quantifiers": "The source says 对每个自然数 n, for every natural number n. The single outer ∀ binds n : Nat throughout the equality. The zero operand is a constant.",
+      "scope_and_credit": "The original statement asserts an elementary identity in the context of an integration exercise. Its source section assigns the exercise no research credit. The statement covers natural-number addition with zero on the right.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The datatype Nat begins at zero and includes each successor, with no finite upper bound. The binder therefore includes 0 and natural numbers beyond any machine word size.",
+      "clause": "natural-domain",
+      "conclusion": "The binder supplies one natural-number argument to the entire equality. The n that appears in the sum and the n on the right side of the equality are the same bound variable.",
+      "definitions": "The source says n is a natural number. The Lean type Nat provides zero and the successor constructor and represents the natural numbers in the committed environment.",
+      "dependencies": "The pinned Lean core provides Nat and its constructors. The target imports Mathlib in the registered profile and uses Nat directly as the domain, without a wrapper or a conversion.",
+      "hypotheses": "The complete domain condition is membership in Nat. In particular, the source contains no positivity, nonzero, upper-bound or arithmetic hypothesis on n.",
+      "nonvacuity": "Nat.zero and Nat.succ Nat.zero are values of the quantified type. Either can be substituted for n without a proof of any auxiliary premise.",
+      "quantifiers": "The domain sentence supplies the type of the variable in the preceding universal statement. It introduces no additional variable, binder or change in quantifier order.",
+      "scope_and_credit": "The definitions section supplies only the domain. The credit section describes the result as elementary and names no individual. The proposal identifies the unnamed portal submission as the source.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "e0ff5e848c94364e62b739cc6c4ebad404ee2116b72abe2a880a21097de21d34",
+  "repository": "lean4human/L4H-20261202-155852-F922-AddingZeroPreservesEveryNat",
+  "reviewer_operation": "lean4human-add-zero-audit-4a4ba482-0efb-462f-8c61-9c2466cdc55e",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I read the entire root README.md Git blob at 0bc0f47701e25cb68de26dfedf032db8d317a9e1, the observed origin/main and an ancestor of the reviewed candidate 0ddb7a0f54e0605f0f1e41a10284e07081d6b690. It is a regular non-executable blob, unchanged between those commits. The SHA-256 of the complete blob agrees with the proposal and registry. Both source excerpts occur verbatim. The same revision's linked portal preparation repeats the title, statement, domain and credit, and links its original Target.lean. That Lean blob, the candidate lean/targets/add-zero/Target.lean and the proposal's embedded Lean are byte-identical, including the final newline. Their common SHA-256 is 23798edfbb000495bce2eefe4c76cca9b75c79091b10f9c4c1bf3d8b4566f719. The saved proposal bytes are from 0ddb7a0f54e0605f0f1e41a10284e07081d6b690.\n\nThe sentence under Original statement asserts that for each natural number n, n + 0 = n. The definitions section specifies the natural-number domain and adds no other condition. The introductory label and following sentence explain the use of the integration pilot for automatic numbering, repository creation and repeat publication. The rest of the root README provides generic proof workspace instructions and a separate Detlefs example. None of these sections adds a premise or conclusion to add-zero. The two clause rows together cover the entire mathematical assertion and its domain. Each corresponding Lean fragment occurs in the target.\n\nThe Lean body binds one n : Nat with a universal quantifier. It asserts equality to that same n with zero as the second operand of natural-number addition. There is no positivity guard, so n = 0 is included, and the domain has no upper cutoff. The body is a closed proposition. Its source contains the Mathlib import and a single proposition definition, with no proof holes or new axioms. The environment files pin Lean leanprover/lean4:v4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679. In that Lean core, Init/Prelude.lean defines Nat.add with the equation for a zero second argument, and Init/Core.lean already proves Nat.add_zero by reflexivity. Introducing arbitrary n and using that equation is a first proof step that also explains the boundary case n = 0. The prior theorem supplies mathematical context for the audit. The submitted target remains a proposition definition.\n\nThe English and Simplified Chinese readings both retain universal quantification over Nat, addition on the right, equality to n, the zero case and the absence of hypotheses. Their titles can be read with the operand order made explicit in both full statements. The motivation follows the source's integration purpose. The contribution describes what a future checked proof would exercise and identifies the identity's use in eliminating a right-hand zero. The frozen publication calls the identity elementary and assigns the exercise no research credit. It names no individual author. The author field describes the unnamed submission, and creates no personal attribution. This is a written-result. This operation supports the correspondence between the original source and the target. Protected owner admission, default-branch elaboration and any proof or publication receipt require their own evidence.",
+  "source_digest": "a26b164d349a627eaa549768c88b9f23345f172935f57cbf7ae8276f55546369",
+  "target_id": "add-zero"
+}
