@@ -1,3 +1,19 @@
+# Adding Zero Preserves Every Nat
+
+## Original statement
+
+【集成试点】对每个自然数 n，n + 0 = n。本题用于验证自动编号、建仓和重复发布。
+
+## Source or original work
+
+Elementary identity for addition in Lean’s Nat. This integration exercise carries no research credit.
+
+## Definitions and assumptions
+
+n is a natural number.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # lean4human 证明工作区
 
 这个模板为每个下游项目接收一个命题 `P`。模板自带空的目标登记表。创建项目后，维护者提交命题原文、出处和 Lean 陈述，贡献者可以用 Lean 证明 `P` 或 `¬ P`。克隆后，在仓库根目录用 `./tbook template status` 查看书库和 Mathesis 两层的安装状态。

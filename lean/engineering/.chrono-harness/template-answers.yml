@@ -1,6 +1,6 @@
 _commit: v0.1.59
 _src_path: gh:chrono-harness/chrono-harness-copier
-repository: the-omega-institute/lean4human-prover-template
+repository: lean4human/L4H-20261202-155852-F922-AddingZeroPreservesEveryNat
 dev_branch: main
 features: [harness]
 generate_check: false
