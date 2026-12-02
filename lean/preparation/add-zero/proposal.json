@@ -1,0 +1,81 @@
+{
+  "clauses": [
+    {
+      "excerpt": "对每个自然数 n，n + 0 = n。",
+      "id": "full-statement",
+      "lean_fragment": "∀ n : Nat, n + 0 = n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "n is a natural number.",
+      "id": "natural-domain",
+      "lean_fragment": "n : Nat",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "lean4human-add-zero-source-correction-1770d3f7-18fd-4072-b75c-e4d405f9b70f",
+  "reading": {
+    "en": {
+      "contribution": "A checked submission would exercise proof intake and bind its CI outcome to this exact proposition. The source supplies an elementary identity for eliminating a zero on the right in a natural-number sum.",
+      "credit": "The frozen source names no author and describes an elementary identity. This integration exercise carries no research credit.",
+      "motivation": "The frozen source uses this exercise to check automatic numbering, repository creation, and repeat publication. Start by identifying the right-hand summand 0 and the quantified domain Nat in the frozen statement.",
+      "statement": "For every natural number n, adding zero on the right gives n + 0 = n. There are no additional hypotheses. The case n = 0 is included.",
+      "title": "Adding Zero Preserves Every Nat"
+    },
+    "zh": {
+      "contribution": "经检查的提交可检验证明受理流程，并将 CI 结果绑定到这条固定命题。该初等恒等式可用于消去自然数加法右侧的零。",
+      "credit": "冻结原文未具名，陈述的是初等恒等式。本集成练习无研究贡献积分。",
+      "motivation": "原文用本练习检验自动编号、建仓和重复发布。先从固定陈述中确认右侧加数为 0，量化范围为自然数。",
+      "statement": "对每个自然数 n，右加零满足 n + 0 = n，包括 n = 0 的情形。命题没有额外假设。",
+      "title": "每个自然数加零后保持不变"
+    }
+  },
+  "repository": "lean4human/L4H-20261202-155852-F922-AddingZeroPreservesEveryNat",
+  "review_scope": {
+    "boundary_cases": "At n = 0 the stated equality specializes to 0 + 0 = 0. The quantifier has no lower bound beyond membership in Nat and no upper cutoff.",
+    "correspondence": {
+      "conclusion": "The sum of each n and zero, in that operand order, equals that same n.",
+      "correspondence": "The frozen Lean body directly encodes the mathematical sentence and the stated type of n.",
+      "definitions": "Nat represents the natural numbers. The literal 0 has type Nat in the sum, + denotes Nat addition, and = denotes equality of natural numbers.",
+      "hypotheses": "The source gives only the type of n. The Lean quantifier binds n : Nat and has no additional hypotheses.",
+      "reviewer": "lean4human-add-zero-audit-4a4ba482-0efb-462f-8c61-9c2466cdc55e",
+      "scope": "The target concerns right addition by zero in Nat. The publication sentence explains the integration exercise, and the source credit section identifies the identity as elementary and assigns no research credit.",
+      "source_statement": "For every natural number n, n + 0 = n."
+    },
+    "dependencies": "The frozen file imports Mathlib. The statement uses Nat, the Nat zero literal, natural addition, equality, and universal quantification from the Lean core environment. It invokes no lemma. The environment uses Lean leanprover/lean4:v4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+    "domains": "One universal quantifier ranges over all natural numbers n in Lean’s Nat, including zero.",
+    "nonvacuity": "Nat is inhabited by 0 and 1. The statement binds n directly and introduces no premise.",
+    "preparer": "lean4human-add-zero-source-correction-1770d3f7-18fd-4072-b75c-e4d405f9b70f",
+    "reviewer": "lean4human-add-zero-audit-4a4ba482-0efb-462f-8c61-9c2466cdc55e",
+    "source_sha256": "a26b164d349a627eaa549768c88b9f23345f172935f57cbf7ae8276f55546369",
+    "target_digest": "23798edfbb000495bce2eefe4c76cca9b75c79091b10f9c4c1bf3d8b4566f719"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Lean4Human portal submission (author unnamed in frozen source)"
+    ],
+    "locator": "Original statement, Definitions and assumptions, and Source or original work",
+    "path": "README.md",
+    "prior_credit": "The frozen submission describes a standard elementary identity for addition in Lean’s Nat. The exercise carries no research credit.",
+    "revision": "0bc0f47701e25cb68de26dfedf032db8d317a9e1",
+    "sha256": "a26b164d349a627eaa549768c88b9f23345f172935f57cbf7ae8276f55546369"
+  },
+  "source_digest": "a26b164d349a627eaa549768c88b9f23345f172935f57cbf7ae8276f55546369",
+  "sources": {
+    "README.md": {
+      "sha256": "a26b164d349a627eaa549768c88b9f23345f172935f57cbf7ae8276f55546369"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop := (\n∀ n : Nat, n + 0 = n\n)\n",
+    "state": "preparing",
+    "target_digest": "23798edfbb000495bce2eefe4c76cca9b75c79091b10f9c4c1bf3d8b4566f719"
+  },
+  "target_id": "add-zero"
+}
