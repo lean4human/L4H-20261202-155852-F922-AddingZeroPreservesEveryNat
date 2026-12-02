@@ -8,5 +8,33 @@
   "harness_revision": "55048672a6a06975ea8b588e2d4e93f374581cda",
   "repository": "lean4human/L4H-20261202-155852-F922-AddingZeroPreservesEveryNat",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "add-zero": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every natural number n, adding zero on the right gives n + 0 = n. There are no additional hypotheses. The case n = 0 is included.",
+          "title": "Adding Zero Preserves Every Nat",
+          "value": "The frozen source uses this exercise to check automatic numbering, repository creation, and repeat publication. Start by identifying the right-hand summand 0 and the quantified domain Nat in the frozen statement.\n\nA checked submission would exercise proof intake and bind its CI outcome to this exact proposition. The source supplies an elementary identity for eliminating a zero on the right in a natural-number sum.\n\nThe frozen source names no author and describes an elementary identity. This integration exercise carries no research credit."
+        },
+        "zh": {
+          "statement": "对每个自然数 n，右加零满足 n + 0 = n，包括 n = 0 的情形。命题没有额外假设。",
+          "title": "每个自然数加零后保持不变",
+          "value": "原文用本练习检验自动编号、建仓和重复发布。先从固定陈述中确认右侧加数为 0，量化范围为自然数。\n\n经检查的提交可检验证明受理流程，并将 CI 结果绑定到这条固定命题。该初等恒等式可用于消去自然数加法右侧的零。\n\n冻结原文未具名，陈述的是初等恒等式。本集成练习无研究贡献积分。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Lean4Human portal submission (author unnamed in frozen source)"
+        ],
+        "locator": "Original statement, Definitions and assumptions, and Source or original work",
+        "path": "lean/preparation/portal-publication/README.md",
+        "prior_credit": "The frozen submission describes a standard elementary identity for addition in Lean’s Nat. The exercise carries no research credit.",
+        "revision": "0bc0f47701e25cb68de26dfedf032db8d317a9e1",
+        "sha256": "df3314b32ba6ba7f279cf76411e5beafa975e5ee73edf241b797e716de538e3d"
+      },
+      "state": "preparing",
+      "target_digest": "23798edfbb000495bce2eefe4c76cca9b75c79091b10f9c4c1bf3d8b4566f719"
+    }
+  }
 }
