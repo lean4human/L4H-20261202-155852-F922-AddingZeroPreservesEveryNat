@@ -17,8 +17,8 @@
     "lean_toolchain": "leanprover/lean4:v4.35.0",
     "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
   },
-  "kind": "open-question",
-  "producer_operation": "lean4human-preparer-6b1043c12825e5dd79d394e2-attempt-1",
+  "kind": "written-result",
+  "producer_operation": "lean4human-add-zero-source-correction-1770d3f7-18fd-4072-b75c-e4d405f9b70f",
   "reading": {
     "en": {
       "contribution": "A checked submission would exercise proof intake and bind its CI outcome to this exact proposition. The source supplies an elementary identity for eliminating a zero on the right in a natural-number sum.",
@@ -43,16 +43,16 @@
       "correspondence": "The frozen Lean body directly encodes the mathematical sentence and the stated type of n.",
       "definitions": "Nat represents the natural numbers. The literal 0 has type Nat in the sum, + denotes Nat addition, and = denotes equality of natural numbers.",
       "hypotheses": "The source gives only the type of n. The Lean quantifier binds n : Nat and has no additional hypotheses.",
-      "reviewer": "lean4human-audit-reserved-2c116a84-0d87-417f-97a3-811984a2153a",
+      "reviewer": "lean4human-add-zero-audit-4a4ba482-0efb-462f-8c61-9c2466cdc55e",
       "scope": "The target concerns right addition by zero in Nat. The publication sentence explains the integration exercise, and the source credit section identifies the identity as elementary and assigns no research credit.",
       "source_statement": "For every natural number n, n + 0 = n."
     },
     "dependencies": "The frozen file imports Mathlib. The statement uses Nat, the Nat zero literal, natural addition, equality, and universal quantification from the Lean core environment. It invokes no lemma. The environment uses Lean leanprover/lean4:v4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
     "domains": "One universal quantifier ranges over all natural numbers n in Lean’s Nat, including zero.",
     "nonvacuity": "Nat is inhabited by 0 and 1. The statement binds n directly and introduces no premise.",
-    "preparer": "lean4human-preparer-6b1043c12825e5dd79d394e2-attempt-1",
-    "reviewer": "lean4human-audit-reserved-2c116a84-0d87-417f-97a3-811984a2153a",
-    "source_sha256": "df3314b32ba6ba7f279cf76411e5beafa975e5ee73edf241b797e716de538e3d",
+    "preparer": "lean4human-add-zero-source-correction-1770d3f7-18fd-4072-b75c-e4d405f9b70f",
+    "reviewer": "lean4human-add-zero-audit-4a4ba482-0efb-462f-8c61-9c2466cdc55e",
+    "source_sha256": "a26b164d349a627eaa549768c88b9f23345f172935f57cbf7ae8276f55546369",
     "target_digest": "23798edfbb000495bce2eefe4c76cca9b75c79091b10f9c4c1bf3d8b4566f719"
   },
   "schema": "mathesis.paper-target-proposal.v1",
@@ -61,15 +61,15 @@
       "Lean4Human portal submission (author unnamed in frozen source)"
     ],
     "locator": "Original statement, Definitions and assumptions, and Source or original work",
-    "path": "lean/preparation/portal-publication/README.md",
+    "path": "README.md",
     "prior_credit": "The frozen submission describes a standard elementary identity for addition in Lean’s Nat. The exercise carries no research credit.",
     "revision": "0bc0f47701e25cb68de26dfedf032db8d317a9e1",
-    "sha256": "df3314b32ba6ba7f279cf76411e5beafa975e5ee73edf241b797e716de538e3d"
+    "sha256": "a26b164d349a627eaa549768c88b9f23345f172935f57cbf7ae8276f55546369"
   },
-  "source_digest": "df3314b32ba6ba7f279cf76411e5beafa975e5ee73edf241b797e716de538e3d",
+  "source_digest": "a26b164d349a627eaa549768c88b9f23345f172935f57cbf7ae8276f55546369",
   "sources": {
     "README.md": {
-      "sha256": "df3314b32ba6ba7f279cf76411e5beafa975e5ee73edf241b797e716de538e3d"
+      "sha256": "a26b164d349a627eaa549768c88b9f23345f172935f57cbf7ae8276f55546369"
     }
   },
   "target": {
