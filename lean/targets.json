@@ -60,5 +60,6 @@
       "state": "ready",
       "target_digest": "23798edfbb000495bce2eefe4c76cca9b75c79091b10f9c4c1bf3d8b4566f719"
     }
-  }
+  },
+  "allow_solution_updates": true
 }
